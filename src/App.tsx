@@ -1293,20 +1293,37 @@ export default function App() {
             </div>
           </div>
 
-          {/* Center: Head of Engineer Credit */}
-          <div className="flex flex-col items-center border-y border-[var(--hairline)] py-4 text-center lg:border-y-0 lg:border-x lg:px-10 lg:py-1">
-            <p className="text-xs font-medium text-[var(--ink-muted)]">
-              Head of Engineer
-            </p>
-            <p className="mt-1 font-display text-sm font-semibold text-[var(--ink-primary)] sm:text-base">
-              Wandi Maulana
-            </p>
-            <a
-              href="mailto:wandi@pts.sc"
-              className="mt-0.5 font-mono text-xs text-[var(--ink-secondary)] transition-colors duration-150 hover:text-[var(--ink-primary)] hover:underline underline-offset-4"
-            >
-              wandi@pts.sc
-            </a>
+          {/* Center: Leadership Credits (CEO + Head of Engineer) */}
+          <div className="grid grid-cols-1 divide-y divide-[var(--hairline)] border-y border-[var(--hairline)] text-center sm:grid-cols-2 sm:divide-x sm:divide-y-0 lg:border-y-0 lg:border-x">
+            <div className="flex flex-col items-center justify-center px-6 py-4 lg:px-7 lg:py-1">
+              <p className="text-xs font-medium text-[var(--ink-muted)] whitespace-nowrap">
+                Chief Executive Officer
+              </p>
+              <p className="mt-1 font-display text-sm font-semibold text-[var(--ink-primary)] whitespace-nowrap sm:text-base">
+                Taufiq Muhammad
+              </p>
+              <a
+                href="mailto:taufiqmy31@gmail.com"
+                className="mt-0.5 font-mono text-xs text-[var(--ink-secondary)] transition-colors duration-150 hover:text-[var(--ink-primary)] hover:underline underline-offset-4"
+              >
+                taufiqmy31@gmail.com
+              </a>
+            </div>
+
+            <div className="flex flex-col items-center justify-center px-6 py-4 lg:px-7 lg:py-1">
+              <p className="text-xs font-medium text-[var(--ink-muted)] whitespace-nowrap">
+                Head of Engineer
+              </p>
+              <p className="mt-1 font-display text-sm font-semibold text-[var(--ink-primary)] whitespace-nowrap sm:text-base">
+                Wandi Maulana
+              </p>
+              <a
+                href="mailto:wandi@pts.sc"
+                className="mt-0.5 font-mono text-xs text-[var(--ink-secondary)] transition-colors duration-150 hover:text-[var(--ink-primary)] hover:underline underline-offset-4"
+              >
+                wandi@pts.sc
+              </a>
+            </div>
           </div>
 
           {/* Right: Made in Indonesia + Social Channels */}
