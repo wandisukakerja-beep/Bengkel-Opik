@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  --bg-page: #F6F5F2;
+  --bg-surface: #FDFCFA;
+  --bg-raised: #ECE9E2;
+  --bg-subtle: #E3DFD6;
+  --ink-primary: #1A1917;
+  --ink-secondary: #57544E;
+  --ink-muted: #76726A;
+  --hairline: rgba(26, 25, 23, 0.09);
+  --hairline-strong: rgba(26, 25, 23, 0.22);
+  --accent: #9F1239;
+  --accent-hover: #881337;
+  --accent-tint: rgba(159, 18, 57, 0.08);
+  --ease-atelier: cubic-bezier(0.22, 1, 0.36, 1);
+  --shadow-card: 0 1px 2px rgba(26, 25, 23, 0.04);
+  --shadow-float: 0 12px 32px rgba(26, 25, 23, 0.14);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: var(--bg-page);
+    color: var(--ink-primary);
+    overflow-x: clip;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    overflow-x: clip;
+    background-color: var(--bg-page);
+    color: var(--ink-primary);
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    font-weight: 500;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
