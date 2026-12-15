@@ -62,9 +62,9 @@ const NAV_ITEMS: Array<{
   icon: typeof SlidersHorizontal;
 }> = [
   { id: 'simulasi', label: 'Studio', mobileLabel: 'Studio', icon: SlidersHorizontal },
-  { id: 'racikan', label: 'Racikan', mobileLabel: 'Racikan', icon: Layers },
-  { id: 'bandingkan', label: 'Bandingkan', mobileLabel: 'Adu Warna', icon: ArrowLeftRight },
-  { id: 'galeri', label: 'Galeri', mobileLabel: 'Galeri', icon: LayoutGrid },
+  { id: 'racikan', label: 'Presets', mobileLabel: 'Presets', icon: Layers },
+  { id: 'bandingkan', label: 'Compare', mobileLabel: 'Compare', icon: ArrowLeftRight },
+  { id: 'galeri', label: 'Gallery', mobileLabel: 'Gallery', icon: LayoutGrid },
 ];
 
 interface StoredBuildRef {
@@ -1293,11 +1293,11 @@ export default function App() {
             </div>
           </div>
 
-          {/* Center: Leadership Credits (CEO + Head of Engineer) */}
+          {/* Center: Leadership Credits (COO + Head of Engineer) */}
           <div className="grid grid-cols-1 divide-y divide-[var(--hairline)] border-y border-[var(--hairline)] text-center sm:grid-cols-2 sm:divide-x sm:divide-y-0 lg:border-y-0 lg:border-x">
             <div className="flex flex-col items-center justify-center px-6 py-4 lg:px-7 lg:py-1">
               <p className="text-xs font-medium text-[var(--ink-muted)] whitespace-nowrap">
-                Chief Executive Officer
+                Chief Operation Officer
               </p>
               <p className="mt-1 font-display text-sm font-semibold text-[var(--ink-primary)] whitespace-nowrap sm:text-base">
                 Taufiq Muhammad
